@@ -1,5 +1,7 @@
 1 Download the iso https://fastly.mirror.pkgbuild.com/iso/2026.09.01/ then Select archlinux-2026.09.01-x86_64.iso
+
 2 Flash the USB Or similar using Rufus Or Similar
+
 3 When on Archiso type archinstall
   For Main Filesystem use ext4 its recommended for Forsaken Linux
   For Bootloader Change Systemd-boot to GRUB
@@ -9,14 +11,19 @@
   Dont Select Profile because install minimal first!
   After this Install then yes
   Wait until installation completed
+
 4 After install login as root first then run pacman -Syu then pacman -S nano then nano /etc/pacman.conf then uncomment the # on multilib then ctrl x y enter then pacman -Syu
+
 5 Run pacman -S links then run links https://github.com/syslacklinux/Forsaken-Linux then save the Screenshot From 2026-09-26 20-58-37 Then save then change the name 659432023-e7572573-9fac-4254-8789-8767b3009b7d.png to forsaken-logo.png
+
 6 Run mv /root/forsaken-logo.png /usr/share/pixmaps
   Run cp /usr/share/pixmaps/forsaken-logo.png /usr/share/pixmaps/archlinux-logo.png
   Run cp /usr/share/pixmaps/forsaken-logo.png /usr/share/pixmaps/archlinux-logo.svg
   Run cp /usr/share/pixmaps/forsaken-logo.png /usr/share/pixmaps/archlinux-logo-text.svg
   Run cp /usr/share/pixmaps/forsaken-logo.png /usr/share/pixmaps/archlinux-logo-text-dark.svg
+
 7 Run rm /etc/os-release /etc/issue
+
 8 Create forsaken linux customized static files
   Run sudo nano /etc/os-release
   Add this
