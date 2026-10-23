@@ -75,9 +75,11 @@ For TTY Login auto startx when after login
 
 If you want startx to run automatically every time you log into the first terminal (tty1), add this snippet to your shell's profile file (like ~/.bash_profile or ~/.zprofile)
 
+
 if [[ -z $DISPLAY && $XDG_VTNR -eq 1 ]]; then
     exec startx
 fi
+
 
 NOTE: FORSAKEN LINUX 16-BIT IS NOT SUPPORTED BECAUSE ITS ELKS BASED
 
