@@ -20,6 +20,8 @@ Mainstream support end date=2026.08.21
 
 Extended support end date=2026.08.31
 
+______________________________________________________________________________________________________________________________________________
+
 Forsaken Linux 2
 
 Architecture=amd64,arm64,armel,armhf,i386,mips64el,mipsel,ppc64el,s390x,16-bit
@@ -41,6 +43,8 @@ Released During=Replaced The Codename From Indonesia to Stalemale
 Mainstream support end date=2027.03.30
 
 Extended support end date=2028.06.30
+
+______________________________________________________________________________________________________________________________________________
 
 Forsaken Linux 3
 
