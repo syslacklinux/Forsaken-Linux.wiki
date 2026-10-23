@@ -101,4 +101,4 @@ Then cp /usr/share/pixmaps/forsaken-logo.png /usr/share/systemd/bootctl/splash-a
 
 Recompile the UKI File mkinitcpio -P
 
-Reboot
+Reboot.
