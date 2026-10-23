@@ -3,27 +3,49 @@ You can install desktop environment on Forsaken Linux
 to install
 
 For GNOME sudo pacman -S --needed gnome gnome-tweaks gnome-extra gdm --noconfirm
+
 For KDE sudo pacman -S --needed plasma-meta plasma plasma-desktop plasma-bigscreen dolphin konsole plasma-x11-session plasma-login-manager --noconfirm
+
 For XFCE sudo pacman -S --needed xfce4 xfce4-goodies pavucontrol gvfs xarchiver lightdm lightdm-gtk-greeter --noconfirm
+
 For Cinnamon sudo pacman -S --needed cinnamon system-config-printer gnome-keyring gnome-terminal engrampa gnome-screenshot gvfs-smb xed xdg-user-dirs-gtk lightdm lightdm-gtk-greeter --noconfirm
+
 For MATE sudo pacman -S --needed mate mate-extra lightdm lightdm-gtk-greeter --noconfirm
+
 For LXQT sudo pacman -S --needed lxqt breeze-icons oxygen-icons xdg-utils ttf-freefont l3afpad slock sddm --noconfirm
+
 For LXDE sudo pacman -S --needed lxde lxdm --noconfirm
+
 For Awesome Window Manager sudo pacman -S --needed awesome alacritty xorg-xrandr xterm feh slock terminus-font gnu-free-fonts ttf-liberation xsel --noconfirm
+
 For BSPWM sudo pacman -S --needed bspwm sxhkd dmenu xdo rxvt-unicode lightdm lightdm-gtk-greeter --noconfirm
+
 For Budgie sudo pacman -S --needed materia-gtk-theme budgie konsole dolphin papirus-icon-theme sddm --noconfirm
+
 For COSMIC sudo pacman -S --needed cosmic xdg-user-dirs cosmic-greeter --noconfirm
+
 For Deepin sudo pacman -S --needed deepin deepin-terminal deepin-editor lightdm lightdm-gtk-greeter --noconfirm
+
 For Enlightenment sudo pacman -S --needed enlightenment terminology lightdm lightdm-gtk-greeter --noconfirm
+
 For Hyprland sudo pacman -S --needed hyprland dunst kitty uwsm dolphin wofi xdg-desktop-portal-hyprland qt5-wayland qt6-wayland polkit-kde-agent grim slurp sddm --noconfirm
+
 For i3wm sudo pacman -S --needed i3-wm i3lock i3status i3blocks xss-lock xterm dmenu lightdm lightdm-gtk-greeter --noconfirm
+
 For LabWC sudo pacman -S --needed alacritty labwc lightdm lightdm-gtk-greeter --noconfirm
+
 For Niri sudo pacman -S --needed niri alacritty fuzzel mako xorg-xwayland waybar swaybg swayidle swaylock xdg-desktop-portal-gnome lightdm lightdm-gtk-greeter --noconfirm
+
 For Niri with DMS sudo pacman -S --needed niri dms-shell-niri polkit xdg-desktop-portal-gnome xorg-xwayland matugen cava kimageformats --noconfirm
+
 For Qtile sudo pacman -S --needed qtile alacritty lightdm lightdm-gtk-greeter --noconfirm
+
 For RiverWM sudo pacman -S --needed foot xdg-desktop-portal-wlr river lightdm lightdm-gtk-greeter --noconfirm
+
 For Sway sudo pacman -S --needed sway swaybg swaylock swayidle waybar wmenu brightnessctl grim slurp pavucontrol foot xorg-xwayland lightdm lightdm-gtk-greeter --noconfirm
+
 For Xmonad sudo pacman -S --needed xmonad xmonad-contrib xmonad-extras xterm dmenu lightdm lightdm-gtk-greeter --noconfirm
+
 For FVWM95 sudo pacman -S --needed base-devel autoconf automake pkgconf xorg xorg-xinit xbitmaps libx11 libxt libxext libxpm readline libxmu xscreensaver thunar xterm lxappearance pulseaudio pavucontrol git links loupe totem --noconfirm
            Then git clone https://github.com/Mintsuki/fvwm95.git then cd fvwm95
            Then After all the dependencies are satisfied - configure, build, and install (into /usr/local - change if wanted) fvwm95 by running
@@ -37,8 +59,11 @@ exec fvwm95
 To start it, simply type
 startx
 
+
 For IceWM sudo pacman -S --needed icewm xterm xorg-server xorg-xinit xscreensaver thunar lxdm --noconfirm
+
 For WindowMaker sudo pacman -S --needed windowmaker xorg-server xorg-xinit xorg-xdm --noconfirm
+
 For TWM sudo pacman -S --needed xorg-server xorg-xinit xorg-twm xterm xorg-xdm --noconfirm
 
 After install run enable and start display manager like gdm sddm plasma login manager lightdm or similar (If The DE or WM has Display Manager)
