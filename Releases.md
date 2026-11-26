@@ -10,7 +10,7 @@ New Features=First Version Of Forsaken Linux
 
 Kernel Version=5.10
 
-Status=Oldstable release
+Status=Obsolete release
 
 Release Date=July 17 2026
 
