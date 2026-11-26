@@ -34,7 +34,7 @@ New Features=Replaced Doas to Sudo,Shipped GNOME 43 and KDE Plasma 5.27,Shipped 
 
 Kernel Version=6.1
 
-Status=Current Stable Release Oldstable release
+Status=Current Oldoldstable release
 
 Release Date=September 13 2026
 
@@ -58,7 +58,7 @@ New Features=Kernel 6.18.54-1,GNOME 50,Plasma 6.7,New Desktop Environment Or Win
 
 Kernel Version=6.18.54-1
 
-Status=Current Stable Release
+Status=Current Oldstable Release
 
 Release Date=September 26 2026
 
@@ -67,3 +67,27 @@ Released During=The Weeknd's After Hours Til Dawn Tour at the Jakarta Internatio
 Mainstream support end date=2028-08-09
 
 Extended support end date=2030-06-30
+
+----------------------------------------------------------------------------------------------------------------------------------------------
+
+Forsaken Linux 4
+
+Architecture=amd64 (Regular). aarch64,armv7,armhf,loongarch64,ppc64le,riscv64,s390x,i686,amd64,16-bit (Forsaken Linux Lite).
+
+Codename=Midori
+
+Based On Arch Linux (Regular Forsaken Linux) Alpine Linux (Forsaken Linux Lite) ELKS (Forsaken Linux 16-bit)
+
+New Features=Ship With GNOME 51 And Plasma 6.8,Kernel Version using 7.3.6,turn to stable instead of rolling with builds or new feature,Plasma X11 Is No longer available on Forsaken Linux 4 as Plasma 6.8 Dropped X11 Session
+
+Kernel Version=7.3.6
+
+Status=Current Stable Release
+
+Release Date=November 26 2026
+
+Released During=official submission deadline for Debian 14 ("Forky") community desktop artwork
+
+Mainstream support end date=TBA
+
+Extended support end date=TBA
