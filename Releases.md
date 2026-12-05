@@ -1,4 +1,4 @@
-Forsaken Linux 1
+Forsaken Linux 1 (First Debian based Release)
 
 Architecture=amd64,arm64,armel,armhf,i386,mips,mips64el,mipsel,ppc64el,s390x
 
@@ -46,7 +46,7 @@ Extended support end date=2028.06.30
 
 ______________________________________________________________________________________________________________________________________________
 
-Forsaken Linux 3
+Forsaken Linux 3 (First Arch Based Release)
 
 Architecture=amd64 (Regular). aarch64,armv7,armhf,loongarch64,ppc64le,riscv64,s390x,i686,amd64,16-bit (Forsaken Linux Lite).
 
@@ -70,13 +70,13 @@ Extended support end date=2030-06-30
 
 ----------------------------------------------------------------------------------------------------------------------------------------------
 
-Forsaken Linux 4
+Forsaken Linux 4 (First Stable Release)
 
 Architecture=amd64 (Regular). aarch64,armv7,armhf,loongarch64,ppc64le,riscv64,s390x,i686,amd64,16-bit (Forsaken Linux Lite).
 
 Codename=Midori
 
-Based On Arch Linux (Regular Forsaken Linux) Alpine Linux (Forsaken Linux Lite) ELKS (Forsaken Linux 16-bit)
+Based On Arch Linux (Regular Forsaken Linux) Alpine Linux (Forsaken Linux Lite) ELKS (Forsaken Linux Lite 16-bit)
 
 New Features=Ship With GNOME 51 And Plasma 6.8,Kernel Version using 7.3.6,turn to stable instead of rolling with builds or new feature,Plasma X11 Is No longer available on Forsaken Linux 4 as Plasma 6.8 Dropped X11 Session
 
