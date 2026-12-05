@@ -16,9 +16,9 @@ Release Date=July 17 2026
 
 Released During=Same date when Forsaken Linux was Created
 
-Mainstream support end date=2026.08.21
+Mainstream support end date=2026-08-21
 
-Extended support end date=2026.08.31
+Extended support end date=2026-08-31
 
 ______________________________________________________________________________________________________________________________________________
 
@@ -40,9 +40,9 @@ Release Date=September 13 2026
 
 Released During=Replaced The Codename From Indonesia to Stalemale
 
-Mainstream support end date=2027.03.30
+Mainstream support end date=2027-03-30
 
-Extended support end date=2028.06.30
+Extended support end date=2028-06-30
 
 ______________________________________________________________________________________________________________________________________________
 
