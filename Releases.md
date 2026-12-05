@@ -1,4 +1,4 @@
-Forsaken Linux 1 (First Debian based Release)
+Forsaken Linux 1 (First Debian Based Release)
 
 Architecture=amd64,arm64,armel,armhf,i386,mips,mips64el,mipsel,ppc64el,s390x
 
