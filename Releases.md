@@ -88,6 +88,6 @@ Release Date=November 26 2026
 
 Released During=official submission deadline for Debian 14 ("Forky") community desktop artwork
 
-Mainstream support end date=TBA
+Mainstream support end date=2028-08-09
 
-Extended support end date=TBA
+Extended support end date=2030-06-30
