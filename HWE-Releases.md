@@ -6,4 +6,6 @@ Closed on=September 16 2026
 HWE 2
 Release Date=September 26 2026
 Based on=Arch Linux Kernels (Non LTS Mainline),Alpine Linux linux-stable kernel (Forsaken Linux Lite)
-Closed on=TBD
+Closed on=December 12 2026
+
+Completely Discontinued=December 12 2026
