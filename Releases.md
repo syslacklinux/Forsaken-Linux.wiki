@@ -1,3 +1,5 @@
+Pre Stable Release
+
 Forsaken Linux 1 (First Debian Based Release)
 
 Architecture=amd64,arm64,armel,armhf,i386,mips,mips64el,mipsel,ppc64el,s390x
@@ -20,7 +22,6 @@ Mainstream support end date=2026-08-21
 
 Extended support end date=2026-08-31
 
-______________________________________________________________________________________________________________________________________________
 
 Forsaken Linux 2
 
@@ -44,7 +45,6 @@ Mainstream support end date=2027-03-30
 
 Extended support end date=2028-06-30
 
-______________________________________________________________________________________________________________________________________________
 
 Forsaken Linux 3 (First Arch Based Release)
 
@@ -69,6 +69,8 @@ Mainstream support end date=2028-08-09
 Extended support end date=2030-06-30
 
 ----------------------------------------------------------------------------------------------------------------------------------------------
+
+Fully Stable Release
 
 Forsaken Linux 4 (First Stable Release)
 
