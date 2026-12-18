@@ -72,7 +72,7 @@ Extended support end date=2030-06-30
 
 Fully Stable Release
 
-Forsaken Linux 4 (First Stable Release)
+Forsaken Linux 4 (First Fully Stable Release)
 
 Architecture=amd64 (Regular). aarch64,armv7,armhf,loongarch64,ppc64le,riscv64,s390x,i686,amd64,16-bit (Forsaken Linux Lite).
 
